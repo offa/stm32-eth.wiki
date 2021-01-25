@@ -5,4 +5,4 @@
 
 ## Links
 
-- [ARM GCC (arm-none-eabi)](https://launchpad.net/gcc-arm-embedded)
+- [ARM GCC (arm-none-eabi)](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm)
